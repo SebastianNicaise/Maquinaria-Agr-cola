@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editar Reservaciones</title>
+    <!--IMPORTANTE. SCRIPT DE JQ ULTIMA VERSIÓN PARA USAR AJAX (DEBES DESCARGARLO Y CAMBIA LA RUTA COMO GUSTES)-->
+    <script src="jquery-3.6.4.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="css/estilos.css">
+    <script src="reservaciones.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="css/editar.css">
+</head>
+<body>
+    <h3>
+        Actualizar datos de las reservaciones
+    </h3>
+    <!--FORMULARIO PARA ACTUALIZAR DATOS-->
+    <form id="formReservaciones">
+        <div class="row">
+            <div class="col">
+                <input type="hidden" class="form-control" placeholder="Cedula" id="cedula_us">
+                <input type="hidden"  id="id_reservacion">
+                <br>
+                <input type="text" class="form-control" placeholder="Mini Tractor" id="estadoMiniTractor">
+                <div id="emailHelp" class="form-text">Reserva del Mini Tractor.</div>
+            </div>
+            <div class="col">
+                <br>
+                <input type="text" class="form-control" placeholder="Monocultor" id="estadoMonocultor">
+                <div id="emailHelp" class="form-text">Reserva Monocultor.</div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <br>
+                <input type="text" class="form-control" placeholder="Mezcladora" id="estadoMezcladora">
+                <div id="emailHelp" class="form-text">Reserva de la mezcladora.</div>
+            </div>
+            
+            <div class="col">
+                <br>
+                <input type="text" class="form-control" placeholder="Atomizar" id="estadoAtomizar">
+                <div id="emailHelp" class="form-text">Reserva del Atomizador.</div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <br>
+                <input type="text" class="form-control" placeholder="Sierra" id="estadoMotosierra">
+                <div id="emailHelp" class="form-text">Reserva Moto Sierra.</div>
+            </div>
+            <div class="col">
+                <br>
+                <input type="text" class="form-control" placeholder="Rotador" id="estadoRotador">
+                <div id="emailHelp" class="form-text">Reserva del Rotador.</div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <br>
+                <input type="date" class="form-control" placeholder="fecha inicio" id="fecInicial">
+                <div id="emailHelp" class="form-text">Reserva de la Fecha Inicial.</div>
+            </div>
+            <div class="col">
+                <br>
+                <input type="date" class="form-control" placeholder="fecha final" id="fecFinal">
+                <div id="emailHelp" class="form-text">Reserva de la Fecha Final.</div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <br>
+                <input type="text" class="form-control" placeholder="provincia" id="provincia">
+                <div id="emailHelp" class="form-text">Provincia.</div>
+            </div>
+            <div class="col">
+                <br>
+                <input type="text" class="form-control"  id="precioTotal">
+                <div id="emailHelp" class="form-text" >Precio a pagar.</div>
+            </div>
+        </div>
+        <!--Inpute no visible. Evita editar el id y no realizar la actualización-->
+        
+        
+        <div class="col">
+            <br>
+            <button class="btn btn-success" id="btn">Actualizar</button>
+        </div>
+    </form>
+
+    <!--TABLA PARA MOSTRAR DATOS-->
+    <div class="contentTable">
+        <table class="table table-bordered mb-0">
+            <thead>
+                <tr>
+                    <th>Registro</th>
+                    <th>Identificac&iacute;on</th>
+                    <th>Mini Tractor</th>
+                    <th>Monocultor</th>
+                    <th>Mezcladora</th>
+                    <th>Atomizar</th>
+                    <th>Motosierra</th>
+                    <th>Rotador</th>
+                    <th>Fecha Inicio</th>
+                    <th>Fecha Final</th>
+                    <th>Provincia</th>
+                    <th>Precio Total</th>
+                    <th>Editar</th>
+                </tr>
+            </thead>
+            <tbody id="bodyTable">
+                <!--AQUI SE MUESTRAN TODOS LOS DATOS EXISTENTES EN LA BD 
+                POR MEDIO DE LA PETICIÓN AJAX-->
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+/*body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.container {
+    background-color: #fff;
+    height: 100vh;
+    width: 100vh;
+}
+*/
+.navbar{
+    border-width: medium;
+    border-style: solid; 
+    border-color: #38d39f;
+    height: 100px;
+    width: 1000px;
+}
+
+.card{
+    border-width: thin;
+    border-style: solid; 
+    border-color: #38d39f;
+}
